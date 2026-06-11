@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: "Google Sans Flex", var(--font-sans);
+  font-variation-settings: "ROND" 100;
+}

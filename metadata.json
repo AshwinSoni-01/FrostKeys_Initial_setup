@@ -1,0 +1,6 @@
+{
+  "name": "Frostkeys",
+  "description": "Configure Frostkeys dynamic input methods with custom gestures and smart integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
